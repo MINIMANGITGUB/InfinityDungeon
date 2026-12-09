@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "infdungeon",
+  "version": "${version}",
+  "name": "Infinity Dungeon",
+  "description": "Бесконечное подземелье: хаб, генерация комнат, ключи, боссы.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["idg.InfDungeon"],
+    "client": ["idg.client.InfDungeonClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

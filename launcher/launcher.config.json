@@ -1,0 +1,20 @@
+{
+    "title":  "Infinity Dungeon",
+    "repo":  "MINIMANGITGUB/InfinityDungeon",
+    "asset":  "InfinityDungeon.zip",
+    "exe":  "pack.json",
+    "dataFolder":  "InfinityDungeon",
+    "saveDir":  "%LOCALAPPDATA%/InfinityDungeon/game/saves",
+    "keepFiles":  [
+
+                  ],
+    "launcherName":  "InfinityDungeonLauncher",
+    "icon":  "",
+    "windowWidth":  240,
+    "windowHeight":  150,
+    "outDir":  "%DESKTOP%",
+    "buildCommand":  "powershell -ExecutionPolicy Bypass -File pack.ps1",
+    "files":  [
+                  "../dist/pack"
+              ]
+}

@@ -1,0 +1,21 @@
+{
+  "screen": { "baseWidth": 384, "baseHeight": 216 },
+  "window": { "width": 123, "height": 92, "sprite": "window" },
+  "shadow": { "dx": 2, "dy": 3, "grow": 1, "color": "#000000", "alpha": 150 },
+  "elements": [
+    { "id": "panel",    "sprite": "panel",        "l": 3,  "t": 11, "r": 3,  "b": 16 },
+    { "id": "minimize", "sprite": "button_gray",  "icon": "icon_minimize", "r": 18, "t": 2, "w": 7,  "h": 7 },
+    { "id": "maximize", "sprite": "button_gray",  "icon": "icon_maximize", "r": 10, "t": 2, "w": 7,  "h": 7 },
+    { "id": "close",    "sprite": "button_gray",  "icon": "icon_close",    "r": 2,  "t": 2, "w": 7,  "h": 7 },
+    { "id": "buttonB",  "sprite": "button_gray",  "icon": "icon_b",        "r": 46, "b": 4, "w": 9,  "h": 9 },
+    { "id": "cancel",   "sprite": "button_gray",  "icon": "icon_cross",    "r": 34, "b": 4, "w": 9,  "h": 9 },
+    { "id": "play",     "sprite": "button_green", "icon": "icon_play",     "r": 3,  "b": 4, "w": 28, "h": 9 }
+  ],
+  "progress": { "l": 3, "r": 59, "b": 4, "h": 3, "back": "progress_back", "fill": "progress_fill_green" },
+  "scroll": { "r": 5, "t": 13, "b": 19, "thumbHeight": 12, "minThumbHeight": 6, "track": "scroll_track", "thumb": "scroll_thumb" },
+  "text": {
+    "style": "thin",
+    "console": { "l": 6, "t": 14, "lineStep": 8, "titleColor": "#FFF3EF", "versionColor": "#83769C", "color": "#C6C3C6" },
+    "percent": { "l": 3, "b": 14, "color": "#FFF3EF", "shadow": "#4A4A4A" }
+  }
+}

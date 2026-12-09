@@ -1,0 +1,5 @@
+mod/.gradle/
+mod/build/
+mod/run/
+dist/
+preview/out/
